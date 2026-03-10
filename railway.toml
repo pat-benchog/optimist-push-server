@@ -1,0 +1,8 @@
+# Railway automatically detects Node.js and runs npm start
+# No special config needed — this file is just documentation
+
+# Deployment steps:
+# 1. Go to railway.app → New Project → Deploy from GitHub
+# 2. Connect this folder as a GitHub repo
+# 3. Set environment variables in Railway dashboard
+# 4. Railway gives you a public URL like: https://optimist-push.up.railway.app
